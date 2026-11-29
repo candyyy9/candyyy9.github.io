@@ -63,11 +63,10 @@ permalink: /
   }
 
   .academic-content h2 {
-    margin-top: 0;
     scroll-margin-top: 6rem;
   }
 
-  .academic-content section + section {
+  .academic-content h2:not(:first-child) {
     margin-top: 3rem;
     padding-top: 2rem;
     border-top: 1px solid var(--global-divider-color);
@@ -128,8 +127,6 @@ permalink: /
   </aside>
 
   <main class="academic-content" markdown="1">
-    <section id="about" markdown="1">
-
 ## About
 
 I am **Ziyi Wang** at the University of Electronic Science and Technology of China (UESTC).
@@ -140,19 +137,11 @@ Find my publications on [Google Scholar](https://scholar.google.com/citations?us
 
 You can reach me at [ziyiwang0321@gmail.com](mailto:ziyiwang0321@gmail.com).
 
-</section>
-
-<section id="education" markdown="1">
-
 ## Education
 
 **University of Electronic Science and Technology of China (UESTC)**
 
 Degree and dates will be added here.
-
-</section>
-
-<section id="publication" markdown="1">
 
 ## Publication
 
@@ -174,15 +163,9 @@ For the latest list and citation details, visit my [Google Scholar profile](http
 - [Urban Building Coverage Areas Calculation and 3D Modeling Based on UAV LiDAR](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uWvfHhAAAAAJ&citation_for_view=uWvfHhAAAAAJ:u-x6o8ySG0sC). _IGARSS 2024_.
 - [Individual Tree Crown Extraction from High Resolution Image Based on a Threshold-Improved Watershed Algorithm](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uWvfHhAAAAAJ&citation_for_view=uWvfHhAAAAAJ:u5HHmVD_uO8C). _IGARSS 2024_.
 
-</section>
-
-<section id="experience" markdown="1">
-
 ## Experience
 
 Research and professional experience will be added here.
-
-</section>
 
   </main>
 </div>
