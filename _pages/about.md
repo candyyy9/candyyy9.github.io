@@ -15,7 +15,6 @@ permalink: /
 
   body .container[role="main"] {
     max-width: 1160px;
-    margin-top: 0 !important;
   }
 
   .academic-top-sections {
