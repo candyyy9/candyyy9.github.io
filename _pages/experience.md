@@ -3,7 +3,7 @@ layout: page
 title: experience
 permalink: /experience/
 description: Research and professional experience of Ziyi Wang.
-nav: true
+nav: false
 nav_order: 4
 ---
 

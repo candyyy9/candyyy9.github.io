@@ -3,7 +3,7 @@ layout: page
 title: education
 permalink: /education/
 description: Education of Ziyi Wang.
-nav: true
+nav: false
 nav_order: 2
 ---
 
