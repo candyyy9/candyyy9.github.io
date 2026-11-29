@@ -15,20 +15,29 @@ permalink: /
 
   body .container[role="main"] {
     max-width: 1160px;
+    padding-top: 5rem;
   }
 
   .academic-top-sections {
-    position: sticky;
+    position: fixed;
     top: 0;
-    z-index: 10;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--global-divider-color);
+    background: var(--global-bg-color);
+  }
+
+  .academic-top-inner {
     display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
+    align-items: center;
     gap: 0.5rem 1.5rem;
-    margin-bottom: 2rem;
-    padding: 0.75rem 0;
-    border-bottom: 1px solid var(--global-divider-color);
-    background: var(--global-bg-color);
+    max-width: 1160px;
+    min-height: 3.5rem;
+    margin: 0 auto;
+    padding: 0.75rem 15px;
   }
 
   .academic-home {
@@ -265,10 +274,9 @@ permalink: /
   }
 
   @media (max-width: 767px) {
-    .academic-top-sections {
+    .academic-top-inner {
       justify-content: flex-start;
       gap: 0.5rem 1rem;
-      margin-bottom: 1.5rem;
     }
 
     .academic-home {
@@ -289,13 +297,22 @@ permalink: /
       display: none;
     }
   }
+
+  @media (max-width: 420px) {
+    .academic-top-inner {
+      gap: 0.5rem 0.65rem;
+      font-size: 0.9rem;
+    }
+  }
 </style>
 
 <nav class="academic-top-sections" aria-label="Top page sections">
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#publication">Publication</a>
-  <a href="#experience">Experience</a>
+  <div class="academic-top-inner">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#publication">Publication</a>
+    <a href="#experience">Experience</a>
+  </div>
 </nav>
 
 <div class="academic-home">
