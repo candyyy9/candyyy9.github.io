@@ -9,10 +9,6 @@ permalink: /
     display: none;
   }
 
-  body.fixed-top-nav {
-    padding-top: 0;
-  }
-
   body .container[role="main"] {
     max-width: 1160px;
     padding-top: 5rem;
@@ -305,6 +301,10 @@ permalink: /
     }
   }
 </style>
+
+<script>
+  document.currentScript.closest('.container[role="main"]').classList.remove('mt-5');
+</script>
 
 <nav class="academic-top-sections" aria-label="Top page sections">
   <div class="academic-top-inner">
