@@ -1,12 +1,9 @@
 ---
-layout: page
+layout: default
 title: education
 permalink: /education/
-description: Education of Ziyi Wang.
 nav: false
-nav_order: 2
+redirect: /#education
 ---
 
-## University of Electronic Science and Technology of China (UESTC)
-
-Degree and dates will be added here.
+Education is on the [homepage](/#education).

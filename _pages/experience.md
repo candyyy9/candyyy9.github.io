@@ -1,10 +1,9 @@
 ---
-layout: page
+layout: default
 title: experience
 permalink: /experience/
-description: Research and professional experience of Ziyi Wang.
 nav: false
-nav_order: 4
+redirect: /#experience
 ---
 
-Research and professional experience will be added here.
+Experience is on the [homepage](/#experience).
