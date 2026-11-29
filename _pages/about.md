@@ -133,6 +133,30 @@ permalink: /
     content: "";
   }
 
+  .publication-cover.has-figure {
+    display: block;
+    padding: 0;
+    background: #fff;
+  }
+
+  .publication-cover.has-figure::after {
+    display: none;
+  }
+
+  .publication-cover.has-figure .publication-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+  }
+
+  .publication-figure {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #fff;
+  }
+
   .publication-badge {
     position: relative;
     z-index: 1;
@@ -226,6 +250,10 @@ permalink: /
     .publication-cover {
       min-height: 160px;
     }
+
+    .publication-figure {
+      height: 180px;
+    }
   }
 
   @media (max-width: 767px) {
@@ -312,9 +340,9 @@ For the latest list and citation details, visit my [Google Scholar profile](http
 
 <div class="publication-cards">
 <article class="publication-card">
-  <div class="publication-cover" style="--cover-start: #243f68; --cover-end: #7289b8">
+  <div class="publication-cover has-figure">
     <span class="publication-badge">arXiv 2026</span>
-    <span class="publication-cover-topic">Video<br>Generation</span>
+    <img class="publication-figure" src="{{ '/assets/img/publications/weave-overview.png' | relative_url }}" alt="Figure 2 from Weave Forcing: semantic slot routing and masked memory weaving" loading="lazy">
   </div>
   <div class="publication-details">
     <h3 class="publication-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=uWvfHhAAAAAJ&amp;citation_for_view=uWvfHhAAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener noreferrer">Weave Forcing: Compositional memory routing for interactive long video generation</a></h3>
@@ -328,9 +356,9 @@ For the latest list and citation details, visit my [Google Scholar profile](http
 </article>
 
 <article class="publication-card">
-  <div class="publication-cover" style="--cover-start: #314b69; --cover-end: #7397a9">
+  <div class="publication-cover has-figure">
     <span class="publication-badge">arXiv 2025</span>
-    <span class="publication-cover-topic">Multi-Agent<br>Planning</span>
+    <img class="publication-figure" src="{{ '/assets/img/publications/wandaplan-overview.png' | relative_url }}" alt="Figure 1 from WandaPlan: travel planning agents and fraud scenarios" loading="lazy">
   </div>
   <div class="publication-details">
     <h3 class="publication-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=uWvfHhAAAAAJ&amp;citation_for_view=uWvfHhAAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener noreferrer">Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning</a></h3>
@@ -344,9 +372,9 @@ For the latest list and citation details, visit my [Google Scholar profile](http
 </article>
 
 <article class="publication-card">
-  <div class="publication-cover" style="--cover-start: #3f4372; --cover-end: #8a8fc0">
+  <div class="publication-cover has-figure">
     <span class="publication-badge">arXiv 2025</span>
-    <span class="publication-cover-topic">Physics<br>Reasoning</span>
+    <img class="publication-figure" src="{{ '/assets/img/publications/physicsminions-overview.png' | relative_url }}" alt="Figure 1 from PhysicsMinions: visual, logic and review studios" loading="lazy">
   </div>
   <div class="publication-details">
     <h3 class="publication-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=uWvfHhAAAAAJ&amp;citation_for_view=uWvfHhAAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener noreferrer">Physicsminions: Winning gold medals in the latest physics olympiads with a coevolutionary multimodal multi-agent system</a></h3>
