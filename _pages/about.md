@@ -5,6 +5,20 @@ permalink: /
 ---
 
 <style>
+  .academic-top-sections {
+    position: sticky;
+    top: 3.5rem;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 2rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+    background: var(--global-bg-color);
+  }
+
   .academic-home {
     display: grid;
     grid-template-columns: minmax(190px, 240px) minmax(0, 1fr);
@@ -14,7 +28,7 @@ permalink: /
 
   .academic-sidebar {
     position: sticky;
-    top: 6rem;
+    top: 8rem;
     padding-bottom: 2rem;
   }
 
@@ -63,7 +77,7 @@ permalink: /
   }
 
   .academic-content h2 {
-    scroll-margin-top: 6rem;
+    scroll-margin-top: 9rem;
   }
 
   .academic-content h2:not(:first-child) {
@@ -77,6 +91,12 @@ permalink: /
   }
 
   @media (max-width: 767px) {
+    .academic-top-sections {
+      justify-content: flex-start;
+      gap: 0.5rem 1rem;
+      margin-bottom: 1.5rem;
+    }
+
     .academic-home {
       grid-template-columns: 1fr;
       gap: 1.75rem;
@@ -92,12 +112,17 @@ permalink: /
     }
 
     .academic-sections {
-      flex-direction: row;
-      flex-wrap: wrap;
-      column-gap: 1rem;
+      display: none;
     }
   }
 </style>
+
+<nav class="academic-top-sections" aria-label="Top page sections">
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#publication">Publication</a>
+  <a href="#experience">Experience</a>
+</nav>
 
 <div class="academic-home">
   <aside class="academic-sidebar" aria-label="Profile and section links">
