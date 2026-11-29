@@ -5,13 +5,22 @@ permalink: /
 ---
 
 <style>
+  body > header {
+    display: none;
+  }
+
+  body.fixed-top-nav {
+    padding-top: 0;
+  }
+
   body .container[role="main"] {
     max-width: 1160px;
+    margin-top: 0 !important;
   }
 
   .academic-top-sections {
     position: sticky;
-    top: 3.5rem;
+    top: 0;
     z-index: 10;
     display: flex;
     flex-wrap: wrap;
@@ -32,7 +41,7 @@ permalink: /
 
   .academic-sidebar {
     position: sticky;
-    top: 8rem;
+    top: 4.5rem;
     padding-bottom: 2rem;
   }
 
@@ -81,7 +90,7 @@ permalink: /
   }
 
   .academic-content h2 {
-    scroll-margin-top: 9rem;
+    scroll-margin-top: 5rem;
   }
 
   .academic-content h2:not(:first-child) {
