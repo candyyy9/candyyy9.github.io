@@ -70,8 +70,7 @@ permalink: /
     line-height: 1.5;
   }
 
-  .academic-links,
-  .academic-sections {
+  .academic-links {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -81,11 +80,6 @@ permalink: /
   .academic-links {
     margin-bottom: 1.5rem;
     overflow-wrap: anywhere;
-  }
-
-  .academic-sections {
-    padding-top: 1rem;
-    border-top: 1px solid var(--global-divider-color);
   }
 
   .academic-content {
@@ -289,9 +283,6 @@ permalink: /
       width: 140px;
     }
 
-    .academic-sections {
-      display: none;
-    }
   }
 
   @media (max-width: 420px) {
@@ -332,13 +323,6 @@ permalink: /
       <a href="https://scholar.google.com/citations?user=uWvfHhAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
       <a href="https://github.com/candyyy9" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
-
-    <nav class="academic-sections" aria-label="Page sections">
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#publication">Publication</a>
-      <a href="#experience">Experience</a>
-    </nav>
 
   </aside>
 
