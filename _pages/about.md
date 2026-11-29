@@ -20,4 +20,6 @@ I am **Ziyi Wang** at the University of Electronic Science and Technology of Chi
 
 My research interests include **video generation**, **multimodal learning**, and **vision-language-action (VLA) models**.
 
+Find my publications on [Google Scholar](https://scholar.google.com/citations?user=uWvfHhAAAAAJ&hl=en).
+
 You can reach me at [ziyiwang0321@gmail.com](mailto:ziyiwang0321@gmail.com).
