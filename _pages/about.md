@@ -5,8 +5,8 @@ permalink: /
 subtitle: University of Electronic Science and Technology of China (UESTC)
 profile:
   align: right
-  image:
-  image_circular: false
+  image: ziyi-wang.jpg
+  image_circular: true
   more_info:
 selected_papers: false
 social: true
